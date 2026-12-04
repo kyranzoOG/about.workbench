@@ -1,0 +1,133 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --wb-bg: #fafbf8;
+  --wb-accent: #bef264;
+  color-scheme: light;
+}
+
+html.dark {
+  --wb-bg: #000000;
+  --wb-accent: #bef264;
+  color-scheme: dark;
+}
+
+html {
+  background-color: var(--wb-bg);
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: var(--wb-bg);
+  overflow-x: hidden;
+}
+
+html,
+body,
+#root,
+#root * {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+img,
+svg {
+  -webkit-user-drag: none;
+  user-drag: none;
+}
+
+/* Translucent glass surfaces — Light & Dark paired cleanly */
+.wb-glass {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.78) 0%,
+    rgba(245, 248, 240, 0.66) 100%
+  );
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(18, 26, 12, 0.1);
+}
+
+html.dark .wb-glass {
+  background: linear-gradient(
+    145deg,
+    rgba(22, 25, 19, 0.62) 0%,
+    rgba(10, 12, 9, 0.48) 100%
+  );
+  border: 1px solid rgba(255, 255, 255, 0.085);
+}
+
+.wb-glass-soft {
+  background: linear-gradient(
+    160deg,
+    rgba(255, 255, 255, 0.72) 0%,
+    rgba(243, 247, 236, 0.6) 100%
+  );
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(18, 26, 12, 0.09);
+}
+
+html.dark .wb-glass-soft {
+  background: linear-gradient(
+    160deg,
+    rgba(18, 20, 15, 0.44) 0%,
+    rgba(8, 9, 7, 0.34) 100%
+  );
+  border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.wb-glass-exclusive {
+  background: linear-gradient(
+    145deg,
+    rgba(244, 251, 228, 0.86) 0%,
+    rgba(234, 245, 211, 0.72) 100%
+  );
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(101, 163, 13, 0.32);
+}
+
+html.dark .wb-glass-exclusive {
+  background: linear-gradient(
+    145deg,
+    rgba(24, 30, 16, 0.68) 0%,
+    rgba(10, 13, 8, 0.56) 100%
+  );
+  border: 1px solid rgba(190, 242, 100, 0.22);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--wb-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 80, 0.35);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(132, 204, 22, 0.65);
+}

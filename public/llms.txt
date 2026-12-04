@@ -1,0 +1,28 @@
+# Workbench
+
+> Official informational website for Workbench — a customized fork of Blockbench and a collection of creative tools and utilities for MultiCraft Build and Mine and Luanti.
+
+## Pages
+- Main Overview: https://about.workbench.bond/
+- Quick Wiki & Model Showcase: https://about.workbench.bond/wiki
+
+## Creator
+- Created by Kyranzo
+
+## Public Tools
+1. Metadata Editor — Inspect and edit supported MultiCraft metadata.
+2. Seed Viewer — Website-based viewer for MultiCraft world seeds.
+3. Skin Creator — Online skin editor for MultiCraft with PNG export.
+4. MultiCraft Character — Character-focused creative tool built on Workbench's customized Blockbench experience for applying textures, drawing on supported models, and posing characters.
+5. Name Tag — Lookup tool for MultiCraft item string identifiers and node names.
+6. World Editor & Terraform Brush Metadata Editor — Specialized metadata editor for MultiCraft World Editor brushes and Terraform brushes.
+7. Mesecons Microcontroller Emulator — Code and testing environment for Luanti Mesecons microcontrollers.
+
+## Exclusive Tools (Workbench Access Token Required)
+1. Pixel Art Generator — Converts pixel-art designs into MultiCraft building commands.
+2. 3D Build Generator — Converts compatible 3D build designs into MultiCraft building commands.
+
+## Exclusive Access Program
+- Standard token format: WB- followed by six digits (example: WB-123456).
+- Custom tokens may be issued to significant contributors.
+- Tokens are granted selectively after moderator review. Not Everyone Gets Access. Trust Is Earned.

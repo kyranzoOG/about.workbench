@@ -1,0 +1,6 @@
+{
+  "name": "Workbench",
+  "description": "Official informational website for Workbench — a customized fork of Blockbench and collection of creative tools for MultiCraft Build and Mine and Luanti.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
